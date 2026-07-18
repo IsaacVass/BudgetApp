@@ -1,0 +1,36 @@
+Create a budgeting app.
+
+—-Tech Stack—--
+Use Flutter to create the webpage for the app
+Use Firebase as the database
+GitHub will be used for the hosting of the page
+
+—-Project Overview and Requirements—-
+This app will not use any real money, but is just for users to keep track of their money that is in a bank account.
+To start users must create an account or continue with Google
+Then users can access the main features of the app from the home screen
+Edit their profile
+Creating Categories to allocate money towards
+Seeing the amount in each category
+Adding money
+Spending money
+Editing the amount that is allocated towards each category, must add up to 100% to save
+Users should be able to see their previous actions which must be logged, so that they can rollback changes in the case of an error
+
+– Creating Categories to allocate money towards
+User give the category a name, description and icon
+
+– Seeing the amount of money in each category
+On the home page each category should be displayed in a list and when you click on a category you should be able to see the money over time
+
+– Adding Money
+User can tap a button to add money with the option of adding it to a specific category or by their preset allocation percents for each category
+
+– Spending Money
+User can tap a button to “spend money”, decrease the amount of money in a selected category or choose categories to spend from with percent allocations
+
+– Editing the amount that is allocated towards each category
+Users can change the percent that is associated with each category for the adding of money, but it must add up to 100% to save.
+
+– Log user actions like github commits 
+As the user makes changes save them with comments so that the user can review it and try to rollback in case they make a mistake.
